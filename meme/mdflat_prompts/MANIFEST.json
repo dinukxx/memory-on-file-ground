@@ -1,0 +1,17 @@
+{
+ "ingest.txt": {
+  "sha256": "2e1a83ff6766f212143e904e216b522d99753c20713f7044685eb4950c28f937",
+  "source_file": "code/agents/md_file.py",
+  "source_constant": "INGEST_PROMPT"
+ },
+ "retrieve_system.txt": {
+  "sha256": "a182002d835fdbd2d3711b745b57bbf4560db259486c5f3cafa855713e927a19",
+  "source_file": "code/agents/md_file.py",
+  "source_constant": "(the retrieve system message line; no named constant)"
+ },
+ "retrieve_user.txt": {
+  "sha256": "636574f663639c0fb163f5e4791443ff924b14ae97d533a9d87259d9b7d93abb",
+  "source_file": "code/agents/md_file.py",
+  "source_constant": "(the retrieve prompt f-string; no named constant)"
+ }
+}

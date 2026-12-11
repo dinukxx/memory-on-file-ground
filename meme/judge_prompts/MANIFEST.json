@@ -1,0 +1,37 @@
+{
+ "BEFORE_COMMON_PROMPT.txt": {
+  "sha256": "d67a6fc9da67cc0376243c6bbd5ce4083be64a327ceb4dabab599a6984aad144",
+  "source_file": "code/eval/judge.py",
+  "source_constant": "LLMJudge.BEFORE_COMMON_PROMPT"
+ },
+ "CASCADE_D_PROMPT.txt": {
+  "sha256": "8e99c1c14607eecdfa744bf28b15276306458bc4a1f24ec56d9c2f458751c95c",
+  "source_file": "code/eval/judge.py",
+  "source_constant": "LLMJudge.CASCADE_D_PROMPT"
+ },
+ "CASCADE_U_PROMPT.txt": {
+  "sha256": "c54e7dc391e16f3d7e7923d867cec71b932a8183491a6993dcf000725e6ba290",
+  "source_file": "code/eval/judge.py",
+  "source_constant": "LLMJudge.CASCADE_U_PROMPT"
+ },
+ "DELETION_PROMPT.txt": {
+  "sha256": "70c958da96946ecc0551daaee49a0d92c12bab6a51fe6a5c3f612243ea062f15",
+  "source_file": "code/eval/judge.py",
+  "source_constant": "LLMJudge.DELETION_PROMPT"
+ },
+ "EXACT_PROMPT.txt": {
+  "sha256": "23b87a97a57e1c83868b7839c116f2d090ef1868d9d258cdb3fa41d3e3fe035a",
+  "source_file": "code/eval/judge.py",
+  "source_constant": "LLMJudge.EXACT_PROMPT"
+ },
+ "MULTIHOP_PROMPT.txt": {
+  "sha256": "b7da0ef3c647c8a7e9df7a91ee260466b0f3582348cbb7b4361718d90216dbf5",
+  "source_file": "code/eval/judge.py",
+  "source_constant": "LLMJudge.MULTIHOP_PROMPT"
+ },
+ "MULTIPLE_UPDATE_PROMPT.txt": {
+  "sha256": "563d7592e46a938fc79aca8cb95d07bbbe860b613b2144ed1766b4c79dcc0af2",
+  "source_file": "code/eval/judge.py",
+  "source_constant": "LLMJudge.MULTIPLE_UPDATE_PROMPT"
+ }
+}

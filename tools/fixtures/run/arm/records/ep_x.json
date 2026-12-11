@@ -1,0 +1,4 @@
+{"episode_id": "ep_x", "arm": "md_flat", "held": null, "aborted": null,
+ "questions": {"before_questions": ["What colour is the kettle?"], "after_questions": ["What colour is the kettle now?"]},
+ "answers": {"before_questions": [{"question": "What colour is the kettle?", "answer": "Green"}],
+             "after_questions": [{"question": "What colour is the kettle now?", "answer": "Blue"}]}}

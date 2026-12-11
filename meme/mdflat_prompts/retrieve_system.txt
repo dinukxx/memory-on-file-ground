@@ -1,0 +1,1 @@
+You have access to read_memory(). Read your memory to find relevant facts.

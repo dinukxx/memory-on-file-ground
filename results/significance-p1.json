@@ -1,0 +1,46 @@
+{
+ "source": "scoring_pass p1 (the counted reference)",
+ "questions_per_arm": 355,
+ "credited": {
+  "system_a": 303,
+  "md_flat": 286
+ },
+ "episodes": 93,
+ "episodes_nonzero_d": 44,
+ "d_distribution": {
+  "-5": 1,
+  "-2": 1,
+  "-1": 12,
+  "0": 49,
+  "1": 24,
+  "2": 6
+ },
+ "T_obs": 17,
+ "primary_test": {
+  "method": "episode-level paired sign-flip test, two-sided, Monte Carlo, 1,000,000 draws, numpy default_rng(seed=20261209), p = (1 + count) / (1 + B): the pre-committed method",
+  "p": 0.08827891172108827,
+  "detail": {
+   "count_ge": 88278,
+   "draws": 1000000,
+   "seed": 20261209,
+   "numpy": "2.5.4",
+   "p": 0.08827891172108827
+  }
+ },
+ "confirmation_of_primary": {
+  "method": "the same sign-flip null distribution, enumerated exactly by integer dynamic programming; stdlib only, no seed; NOT the pre-committed method, reported beside it",
+  "p": 0.0885790836994147,
+  "p_as_fraction": "389574930021/4398046511104"
+ },
+ "secondary_test": {
+  "method": "exact two-sided McNemar test on the discordant questions (pre-committed)",
+  "b_system_a_right_md_flat_wrong": 43,
+  "c_md_flat_right_system_a_wrong": 26,
+  "p": 0.053289363816513634
+ },
+ "governing_p": 0.08827891172108827,
+ "governing_test": "primary: episode-level permutation test (Monte Carlo)",
+ "alpha": 0.05,
+ "significant": false,
+ "claim": "the gap is not established: not statistically significant at 0.05"
+}

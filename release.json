@@ -1,0 +1,27 @@
+{
+ "version": "1.0.0",
+ "status": "public release accompanying the replication note",
+ "kit_repository": "https://github.com/dinukxx/memory-on-file-ground",
+ "dataset_repository": "https://huggingface.co/datasets/dinukxx/memory-on-file-ground-results",
+ "replication_note": "https://gehanpanapitiya.com/memory-on-file-ground",
+ "release_archive_sha256_location": "published with the replication note and in the GitHub release description, not in this file: this file is inside the archive, so its own hash cannot be written here",
+ "meme": {
+  "title": "MEME",
+  "authors": ["Seokwon Jung", "Alexander Rubinstein", "Arnas Uselis", "Sangdoo Yun", "Seong Joon Oh"],
+  "arxiv": "2605.12477",
+  "arxiv_version": "v3 (submitted 27 Nov 2026)",
+  "arxiv_url": "https://arxiv.org/abs/2605.12477v3",
+  "hf_dataset": "https://huggingface.co/datasets/meme-benchmark/MEME",
+  "hf_revision": "7d02962893e7274cd76405b537516ecb824dfc9f",
+  "episode_file": "meme_filler32k.json",
+  "episode_file_sha256": "b3c910f4a00848fa4a4dba5b088208114627dc5a94c457c2888fd98b6b5087a8",
+  "code_repository": "https://github.com/SeokwonJung-Jay/MEME-public",
+  "code_commit": "c34f44be3a99078e9fb2afeb355abd6325083333",
+  "code_license": "MIT (Copyright (c) 2026 The MEME Authors)",
+  "dataset_license": "CC BY 4.0"
+ },
+ "licenses": {
+  "kit": "MIT",
+  "dataset": "cc-by-4.0"
+ }
+}

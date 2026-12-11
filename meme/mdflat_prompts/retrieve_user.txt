@@ -1,0 +1,3 @@
+Extract ONLY the facts relevant to answering the question below. Read your memory file first, then return relevant facts as-is (do not rephrase or summarize). If nothing is relevant, say '(no relevant facts)'.
+
+Question: {question}
