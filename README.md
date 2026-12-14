@@ -16,7 +16,7 @@ paper, arXiv:2605.12477 v3. What in this kit is theirs, and under which notice, 
 - **Dataset (per-question ids, verdicts, answer hashes):** https://huggingface.co/datasets/dinukxx/memory-on-file-ground-results
 - **Replication note:** https://gehanpanapitiya.com/memory-on-file-ground
 - **Release archive sha256:** published with the replication note and in the GitHub release description, not in this file: this file is inside the archive, so its own hash cannot be written here
-- **MEME paper:** Seokwon Jung, Alexander Rubinstein, Arnas Uselis, Sangdoo Yun, Seong Joon Oh. arXiv:2605.12477 v3 (submitted 27 Nov 2026), https://arxiv.org/abs/2605.12477v3
+- **MEME paper:** Seokwon Jung, Alexander Rubinstein, Arnas Uselis, Sangdoo Yun, Seong Joon Oh. arXiv:2605.12477 v3 (dated 30 Nov 2026), https://arxiv.org/abs/2605.12477v3
 - **MEME dataset:** https://huggingface.co/datasets/meme-benchmark/MEME at revision `7d02962893e7274cd76405b537516ecb824dfc9f`; episode file `meme_filler32k.json`, sha256 `b3c910f4a00848fa4a4dba5b088208114627dc5a94c457c2888fd98b6b5087a8` (CC BY 4.0)
 - **MEME code:** https://github.com/SeokwonJung-Jay/MEME-public at commit `c34f44be3a99078e9fb2afeb355abd6325083333` (MIT (Copyright (c) 2026 The MEME Authors))
 <!-- release:end -->

@@ -1,5 +1,5 @@
 {
- "version": "1.0.0",
+ "version": "1.0.1",
  "status": "public release accompanying the replication note",
  "kit_repository": "https://github.com/dinukxx/memory-on-file-ground",
  "dataset_repository": "https://huggingface.co/datasets/dinukxx/memory-on-file-ground-results",
@@ -9,7 +9,7 @@
   "title": "MEME",
   "authors": ["Seokwon Jung", "Alexander Rubinstein", "Arnas Uselis", "Sangdoo Yun", "Seong Joon Oh"],
   "arxiv": "2605.12477",
-  "arxiv_version": "v3 (submitted 27 Nov 2026)",
+  "arxiv_version": "v3 (dated 30 Nov 2026)",
   "arxiv_url": "https://arxiv.org/abs/2605.12477v3",
   "hf_dataset": "https://huggingface.co/datasets/meme-benchmark/MEME",
   "hf_revision": "7d02962893e7274cd76405b537516ecb824dfc9f",
