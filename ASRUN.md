@@ -21,3 +21,30 @@ counted.
 
 The exclusion-rule sha carried by each batch, and the order in which the rule changed, are in `EXCLUSION_RULE.md`.
 Judge prompts and model: `JUDGE_PROMPTS.md`.
+
+## How the model was called (added in 1.0.1)
+
+Both arms reached the model through the same CLI wrapper, invoked the same way, so nothing below distinguishes the
+arms. It is recorded because the reading-cost comparison is only meaningful if the harness adds the same thing to
+both sides, and 1.0.0 did not state it.
+
+Every call ran `claude -p` with:
+
+- `--tools ""`, so no tool definitions were supplied to either arm. Neither arm's token count includes a tool schema.
+- `--mcp-config` pointing at an empty configuration, with `--strict-mcp-config`, so no MCP server was attached.
+- `--setting-sources local`, run from a folder holding no settings, so no project or user settings were loaded.
+- `--safe-mode` and `--disable-slash-commands`.
+
+The CLI's own default system prompt was not replaced. This was deliberate: replacing it would have introduced prompt
+text sitting outside the lock described below, on both arms. It was therefore present, identical and unmodified, on
+every call of both arms, and it is part of the per-call input token counts in the dataset's `data/tokens.jsonl`.
+Being identical across arms it does not affect the ratio between them, but it does mean the absolute per-call figures
+are not the cost of the memory work alone.
+
+What the prompt lock covered: four task prompts (`answer.md`, `answer_tool.md`, `reader.md`, `reliance_label.md`)
+were hashed and checked at run start. The CLI's default system prompt is not one of them and was not under that
+lock. The note's wording was narrowed in 1.0.1 accordingly.
+
+Token basis: the figures reported in the note are per model call, not per session. An ingestion call may take several
+model rounds internally, and each round resends the context; `model_rounds` in `data/tokens.jsonl` is that count per
+call, and `input_tokens_total` is the sum of uncached input, cache creation and cache read for the whole call.
