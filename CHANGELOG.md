@@ -4,10 +4,21 @@ This file covers the scoring kit and its dataset (per-question verdicts and answ
 silently after publication. Any correction becomes a new version (1.0.1, and so on) with a dated entry here saying what
 changed and why.
 
+## 1.0.2 (15 Dec 2026)
+
+Corrects how the 1.0.1 entry below described Seokwon Jung's review, at his request.
+
+1.0.1 said he "confirmed the replication was run correctly". He did not, and could not: the run-side code of both arms
+is withheld, so no reviewer outside this project can check the run itself. What he checked was the benchmark side,
+namely the episode file, the judge and MD-flat prompts, and the scoring rule, and found them consistent with MEME. The
+wording below now says that. The error was ours, not his.
+
+No figure, verdict, hash or published record changes in this version.
+
 ## 1.0.1 (14 Dec 2026)
 
 Corrections following review by Seokwon Jung, an author of the benchmark, who found the benchmark-side setup
-consistent with MEME and raised two points. With thanks for both points.
+consistent with MEME and raised two points. With thanks for both.
 
 - **Relation to MEME v3 restated.** 1.0.0 described the flat baseline as no longer collapsing on dependency reasoning
   as reported in v3. That misdescribed the original, which already reports that a stronger internal LLM partially
