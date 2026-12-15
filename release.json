@@ -1,5 +1,5 @@
 {
- "version": "1.0.2",
+ "version": "1.0.1",
  "status": "public release accompanying the replication note",
  "kit_repository": "https://github.com/dinukxx/memory-on-file-ground",
  "dataset_repository": "https://huggingface.co/datasets/dinukxx/memory-on-file-ground-results",
