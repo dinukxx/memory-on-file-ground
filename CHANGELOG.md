@@ -6,8 +6,8 @@ changed and why.
 
 ## 1.0.1 (14 Dec 2026)
 
-Corrections following review by Seokwon Jung, an author of the benchmark, who confirmed the replication was run
-correctly and raised two points. With thanks for both.
+Corrections following review by Seokwon Jung, an author of the benchmark, who found the benchmark-side setup
+consistent with MEME and raised two points. With thanks for both points.
 
 - **Relation to MEME v3 restated.** 1.0.0 described the flat baseline as no longer collapsing on dependency reasoning
   as reported in v3. That misdescribed the original, which already reports that a stronger internal LLM partially
